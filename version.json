@@ -1,11 +1,11 @@
 {
-  "version": "7.4.3",
-  "versionCode": 41,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.4.3.apk",
+  "version": "7.5.0",
+  "versionCode": 42,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.0.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🏆 Canlı Liderlik Anında Yenilenir: Yeni rekor kırdığında veya tabloyu açtığında güncel küresel sıralama anında yansır!\n• 🛡️ Resmi Takım Adı Koruması: Liderlik tablosunda yalnızca oyundaki resmi takım adları görünür.\n• ✏️ Anlık İsim Senkronu: Yönetici tarafından yapılan kullanıcı adı düzeltmeleri cihaza ve tabloya anında uygulanır.\n---\nİlgilisine:\n• 🏆 Liderlik Önbellek & Eşitleme: Yeni skor gönderildiğinde sunucu ve istemci önbelleği anında temizlenir; tablo açıldığında canlı veriler tazelenir.\n• 🛡️ Takım Adı Beyaz Listesi: Sunucu ve istemci tarafında resmi takım listesi dışı serbest metinler otomatik olarak Anamur Basket olarak normalize edilir.\n• ✏️ Yönetici İsim Güncelleme Koruması: Geri-yazma korumalı renameSeq akışı ile sunucudan gelen isim ve takım güncellemeleri yerel kayda ve açık ekranlara anında uygulanır.",
+  "notes": "• 🎒 2 Slotlu Taktik Çantası: Lobiden 2 taktik güç seç, maçta sadece 2 büyük rahat butonla oyna!\n• 🏀 60/120Hz Fizik, Altın Top & Buzzer-Beater: Çember sekmesi/yuvarlanması, her 5. topta x2/x3 Altın Top ve flaşlı son saniye Buzzer-Beater!\n• 🤝 Arkadaşlık & Ses Yükseltmesi: Karşılıklı arkadaş çıkarma, daha tok basketbol sesleri, Atış Hassasiyeti ve gün ışığı uyumlu nişan kilidi!\n---\nİlgilisine:\n• 🎒 2 Slotlu Taktik Çantası: 6 sıkışık maç içi buton kaldırıldı; lobideki Taktik Çantası şeridinden seçilen 2 güç maçta büyük butonlar olarak açılır.\n• ⚖️ 60/120Hz Fizik Adaleti & Çember Teması: Sabit zaman adımı, kare hızı bağımsız pota/savunma sönümleme, iki uçtan sekme ve şanslı içeri yuvarlanma, hızlandırılmış şut temposu.\n• 🎯 Nişan & Hassasiyet: Zor modlarda ve Online 1v1'de ilk %45 nişan yayı, Ayarlar'da Düşük/Orta/Yüksek Atış Hassasiyeti, yüksek kontrastlı dış çizgi ve nabız hedef kilidi.\n• ⭐ Altın Top, Güvenli Buzzer-Beater & Teselli: Her 5. top x2/x3 Altın Top, Panyadan Temiz / Yüksek Yay / Sert Rüzgar rozet çarpanları, son 1 sn süre dondurma + özel Buzzer-Beater sesi, 4 kayıpta bedava Dev Çember tesellisi.\n• 🔊 Akustik & Arkadaşlık Temizliği: Daha tok sekme/panya/çember/file sesleri, Android titreşim desen uyumu, atomik karşılıklı arkadaşlıktan çıkarma ve Arkadaşlarım sekmesinde kendi hesabını gizleme.",
   "announcement": {
     "id": "",
     "title": "",
