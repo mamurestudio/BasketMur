@@ -1,11 +1,11 @@
 {
-  "version": "7.5.3",
-  "versionCode": 45,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.3.apk",
+  "version": "7.5.4",
+  "versionCode": 46,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.4.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🎯 2D Gölgeli İniş Göstergesi & TV Skorboard\n⚔️ Sıra Tabanlı Online 1v1 & Tutarlı Şutör Karnesi\n✨ Ferah Lobi, Çakışmasız Taktik Çantası & Instagram Linki\n---\nİlgilisine:\n• Havadaki önizleme noktalarının altına 2D saha gölge izdüşümü, derinlik ölçeği ve pota düzleminde yumuşak iniş halkası eklendi (zor modlar ve 1v1'de %45 sınır korunur).\n• Online 1v1 dahil tüm modlarda bölge isabeti, Swish oranı ve Panyalı basket sayaçları düzeltildi.\n• Tek parça TV yayını tarzı maç içi skorboard, çakışmasız Seri/Duraklat/Ses barı ve yenilenmiş Online 1v1 ekranı.\n• Lobi üst bar XP taşması, Taktik Çantası rozet çakışması ve Hakkında @mamurestudio Instagram yönlendirmesi düzeltildi.",
+  "notes": "🛡️ Tek Dokunuş İnteraktif Blok (BLOKLA!) & Canlı Rakip Atışı\n🎯 Temiz Kıvrımlı İmleç (%78 Net + %22 Yumuşak Solma) & 1–4 Adil Rüzgar\n✨ Nefes Alan Sıra Geçişi, Kompakt Sıra Hapı & Tutarlı Altın Şut Sonucu\n---\nİlgilisine:\n• 2D zemin gölge noktaları, yükseklik çizgileri ve alt iniş halkası kaldırıldı; temiz yeşil noktalı yaya dönüldü (Online 1v1'de yayın %78'i net, son %22'si pürüzsüz şeffaflaşır).\n• Online 1v1 savunma sırasındayken BLOKLA! butonu ve saha üstü tek dokunuş desteği eklendi (şut başı 1 zıplama hakkı, doğru zamanlamada BLOK! patlaması, erken/geç zıplamada ERKEN!/GEÇ! geri bildirimi).\n• Gerçek insan ve yapay rakip aynı canlı fizik atışı (1.22 sn) ve tek zıplama savunma akışını kullanır; atış çıktığında 10 sn şut saati durur, sonuç 0.60 sn net gösterildikten sonra sıra değişir.\n• Rüzgar şiddeti 1–4 aralığında dengelendi, hareketli pota hızı keyifli seviyeye çekildi; skorboard altında 1.1 sn görünen kompakt sıra hapı eklendi ve Altın Şut başlık/ödül/ses çelişkisi giderildi.",
   "announcement": {
     "id": "",
     "title": "",
