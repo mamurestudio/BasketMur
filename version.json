@@ -1,11 +1,11 @@
 {
-  "version": "7.5.2",
-  "versionCode": 44,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.2.apk",
+  "version": "7.5.3",
+  "versionCode": 45,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.3.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🏆 Kupa Ligi & Günün Tek Atışı\n⚽ 4 Dengeli Top Sınıfı & 30 Sn Dene\n⚡ Online 1v1 hızlandı, Hızlı Başlangıç düzeltildi\n---\nİlgilisine:\n• Kupalar Sokak'tan Efsane'ye lig sistemine bağlandı; günlük herkese aynı kurulum, günde 3 deneme, günlük liderlik tablosu.\n• Keskin/Panya/Hızlı/Alev dengeli top sınıfları; Bukalemun Top nötr. Pahalı ürünlerde 30 Sn Dene.\n• Haftalık meydan okuma sunucudan, iddialı viral skor kartı.\n• Rakip bekleme süresi ~4 sn, maç akışı hızlandı.",
+  "notes": "🎯 2D Gölgeli İniş Göstergesi & TV Skorboard\n⚔️ Sıra Tabanlı Online 1v1 & Tutarlı Şutör Karnesi\n✨ Ferah Lobi, Çakışmasız Taktik Çantası & Instagram Linki\n---\nİlgilisine:\n• Havadaki önizleme noktalarının altına 2D saha gölge izdüşümü, derinlik ölçeği ve pota düzleminde yumuşak iniş halkası eklendi (zor modlar ve 1v1'de %45 sınır korunur).\n• Online 1v1 dahil tüm modlarda bölge isabeti, Swish oranı ve Panyalı basket sayaçları düzeltildi.\n• Tek parça TV yayını tarzı maç içi skorboard, çakışmasız Seri/Duraklat/Ses barı ve yenilenmiş Online 1v1 ekranı.\n• Lobi üst bar XP taşması, Taktik Çantası rozet çakışması ve Hakkında @mamurestudio Instagram yönlendirmesi düzeltildi.",
   "announcement": {
     "id": "",
     "title": "",
