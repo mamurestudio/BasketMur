@@ -1,11 +1,11 @@
 {
-  "version": "7.4.1",
-  "versionCode": 39,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.4.1.apk",
+  "version": "7.4.2",
+  "versionCode": 40,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.4.2.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🌐 Online 1v1 Düello baştan sona yenilendi: anlık skor barı, sıra kilidi ve hızlı eşleşme!\n• 🛡️ Akıllı Android geri tuşu, Spotify/YouTube Music dostu ses açılışı ve temiz bildirim deneyimi!\n• 🏀 Mamure Studio markasına geçiş & 10 oyun içi hata düzeltmesi!\n---\nİlgilisine:\n• 🌐 Online 1v1: Canlı skor tabelası, sıra kilidi, 25 sn AFK zaman aşımı, galibiyet ödülü/görev bağlantısı ve rakip bulunmazsa anında maç başlatan akıllı eşleşme.\n• 👤 Benzersiz Kullanıcı Adı & Küresel Sıralama: Küfür/argo filtresi, benzersiz nick koruması ve adil liderlik tablosu.\n• 📱 Android İyileştirmeleri: Geri tuşu desteği (modal kapat / maçta duraklat / lobide çift basışla çık), kenar jest ve safe-area koruması, arka planda müzik çalarken otomatik sessiz açılış.\n• 🔧 10 Oyun İçi Düzeltme: Turnuva rakip eşleşmesi, antrenman rüzgar ölçeği, 2 Kişilik varsayılan takım, Challenge 21 özel ödül sayacı ve görsel/metin düzeltmeleri.",
+  "notes": "• 💾 Çift Katmanlı Kayıt Koruması: İlerlemen artık telefon dosyasına ve önbelleğe güvenle yedeklenir!\n• 🪪 Oyuncu Kartı & Onaylı Arkadaşlık: Liderlikte oyuncuya dokunup formasını & istatistiklerini gör, kod veya kullanıcı adıyla arkadaşlık isteği at!\n• 🔋 Pil Koruması, Çevrimdışı Sıralama & Temiz Açılış: Açılış sadeleşti, Tekrar Oyna alta sabitlendi!\n---\nİlgilisine:\n• 💾 Çift Katmanlı Kayıt & Async Boot: Android yerel dosya yedeği (save_backup.json) + IndexedDB + localStorage üçlü koruma, NaN/şema onarıcı ve checksum + klon korumalı BM6 yedek kodları.\n• 🔋 Pil/Isı Koruması & Çevrimdışı Kuyruk: Tam ekran pencerelerde veya arka planda saha döngüsü duraklatılır; internet yokken önbellek sıralaması gösterilir, kırılan rekorlar bağlantı gelince sessizce gönderilir.\n• 🪪 Oyuncu Kartı & Onaylı Arkadaşlık: Liderlik satırından özel forma önizlemesi, unvan, kupa, kazanma oranı % ve favori mod görüntüleme; BM-XXXX kodu veya kullanıcı adıyla onaylı arkadaşlık isteği.\n• ✨ Temiz İlk Açılış & Hızlı Tekrar: Zorunlu açılış pencereleri ve maç başı brifing zorlaması kaldırıldı; bildirim izni 2 maç sonrası sorulur; maç sonu Tekrar Oyna / Ana Menü alta sabitlendi ve Şutör Karnesi isteğe bağlı açılır hale getirildi.",
   "announcement": {
     "id": "",
     "title": "",
