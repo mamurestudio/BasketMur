@@ -7,11 +7,11 @@
   "forceUpdate": false,
   "notes": "🛡️ Online 1v1 Blok & Maç Başlangıcı Donma Hatası Giderildi!\n🔄 Maç Sonu Tekrar Oyna Tuşu Düzeltildi!\n⚡ Temiz Hızlı Eşleşme & Eski Soket Koruması!\n---\nİlgilisine:\n• Online 1v1 tur geçişinde ve maç açılışında şutör ortadan geldiğinde ekranın donmasına yol açan tanımsız değişken referansı (odRoundP -> odP) tamamen düzeltildi; her şut başında sonuç yazıları temizlenir.\n• Online 1v1 maç sonunda Tekrar Oyna tuşuna basınca maç sonu penceresinin (#gameOver) yeni eşleşme penceresinin üstünde kalması sorunu giderildi.\n• Eski/kapanan WebSocket soketlerinden gelen gecikmeli hata/bağlantı uyarıları yoksayılarak Hızlı Eşleşme açılışı pürüzsüz hale getirildi.",
   "announcement": {
-    "id": "",
-    "title": "",
-    "body": "",
-    "action": "",
-    "imageUrl": ""
+    "id": "bm_poster_1798567899524",
+    "title": "🏀 BasketMur",
+    "body": "Basketmur 1v1 Online modu yayında! \"online\" kodunu yaz, altınları kap!",
+    "action": "open_code",
+    "imageUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/notif/poster_1798567897500.jpg"
   },
   "devChallenge": {
     "active": true,
