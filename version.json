@@ -1,11 +1,11 @@
 {
-  "version": "7.4.0",
-  "versionCode": 38,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.4.0.apk",
-  "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
+  "version": "7.4.1",
+  "versionCode": 39,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.4.1.apk",
+  "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🌐 YENİ MOD: CANLI ONLINE 1v1 DÜELLO! İster Rastgele Rakip Bul, ister 4 haneli Oda Koduyla arkadaşınla anında canlı 1v1 kapış!\n• 🏆 11 Sayıya İlk Ulaşan Kazanır — Her Online 1v1 galibiyetine +300 🪙 & +1 🏆 Kupa!\n• ⚡ Ana ekrandaki hızlı mod çubuğuna doğrudan 🌐 Online 1v1 eklendi!\n---\nDetaylar:\n• 🌐 Canlı Online 1v1 Düello: Hesap veya şifre gerekmeden gerçek rakiplerle internet üzerinden sırayla atış kapışması.\n• 🏠 4 Haneli Oda Kodu & ⚡ Rastgele Eşleşme: Oda kurup 4 haneli kodu arkadaşına gönder veya Rastgele Rakip Bul ile anında eşleş.\n• 🎯 Canlı Maç HUD: Maç içinde anlık skor (SEN - RAKİP) ve sıra bilgisi canlı görünür; kazanan +300 🪙 & +1 🏆 kazanır.",
+  "notes": "• 🌐 Online 1v1 Düello baştan sona yenilendi: anlık skor barı, sıra kilidi ve hızlı eşleşme!\n• 🛡️ Akıllı Android geri tuşu, Spotify/YouTube Music dostu ses açılışı ve temiz bildirim deneyimi!\n• 🏀 Mamure Studio markasına geçiş & 10 oyun içi hata düzeltmesi!\n---\nİlgilisine:\n• 🌐 Online 1v1: Canlı skor tabelası, sıra kilidi, 25 sn AFK zaman aşımı, galibiyet ödülü/görev bağlantısı ve rakip bulunmazsa anında maç başlatan akıllı eşleşme.\n• 👤 Benzersiz Kullanıcı Adı & Küresel Sıralama: Küfür/argo filtresi, benzersiz nick koruması ve adil liderlik tablosu.\n• 📱 Android İyileştirmeleri: Geri tuşu desteği (modal kapat / maçta duraklat / lobide çift basışla çık), kenar jest ve safe-area koruması, arka planda müzik çalarken otomatik sessiz açılış.\n• 🔧 10 Oyun İçi Düzeltme: Turnuva rakip eşleşmesi, antrenman rüzgar ölçeği, 2 Kişilik varsayılan takım, Challenge 21 özel ödül sayacı ve görsel/metin düzeltmeleri.",
   "announcement": {
     "id": "",
     "title": "",
