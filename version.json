@@ -23,7 +23,7 @@
   },
   "promoCodes": {},
   "liveEvent": {
-    "active": true,
+    "active": false,
     "title": "Hafta Sonu 2x Etkinliği",
     "coinMult": 2,
     "xpMult": 2,
