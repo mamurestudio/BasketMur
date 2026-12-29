@@ -1,11 +1,11 @@
 {
-  "version": "7.6.1",
-  "versionCode": 50,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.6.1.apk",
+  "version": "7.6.2",
+  "versionCode": 51,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.6.2.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "📲 Yeni Tek Kullanımlık Cihazlar Arası Hesap Taşıma (TR-XXXX-XXXX, 10 dk)!\n♻️ Aynı Telefonda Veri Sıfırlama + Yedek Kurtarmada Sıfır Çift İsim!\n⚡ Yedek Geri Yükleme Sonrası Anında Otomatik Bulut Senkronu!\n---\nİlgilisine:\n• Kayıt Yedekle / Yükle ekranına 10 dakika geçerli tek kullanımlık TR-XXXX-XXXX hesap taşıma kodu eklendi: yeni telefona geçerken kullanıcı adın, BM-XXXX arkadaş kodun, arkadaşların ve liderlik sıran eksiksiz taşınır.\n• Android kalıcı donanım kimliği (deviceHash) açılışta her zaman öncelikli okunur; aynı cihazda veri sıfırlayıp BM6 yedeğini yüklediğinde eski hesabın otomatik birleşir ve liderlikte çift isim oluşmaz.\n• BM6 yedeği yüklendiği anda yerel liderlik önbelleği temizlenir ve bulut profili anında eşitlenir.",
+  "notes": "♻️ İlk Açılışta Tek Dokunuşla Eski Hesabı Geri Yükleme / Taşıma!\n🎨 Yenilenen, Taşmasız ve Ferah Yedek & Hesap Taşıma Arayüzü!\n---\nİlgilisine:\n• Yeni kurulumda \"Kullanıcı Adını Seç\" ekranının hemen altına \"Eski hesabın mı var? Yedekten Geri Yükle / Taşı\" kısayolu eklendi; geçici isim uydurmadan doğrudan BM6 yedeğini veya 10 dk TR-XXXX-XXXX taşıma kodunu yükleyebilirsin.\n• Kayıt Yedekle / Yükle ekranı 3 temiz karta ayrıldı, \"Taşı\" butonunun sağa taşması tamamen giderildi ve ilk kurulumdan açıldığında yalnızca geri yükleme/taşıma alanları öne çıkarıldı.",
   "announcement": {
     "id": "bm_poster_1798567899524",
     "title": "🏀 BasketMur",
