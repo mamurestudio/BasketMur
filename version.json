@@ -21,7 +21,13 @@
     "target": 45,
     "reward": 1500
   },
-  "promoCodes": {},
+  "promoCodes": {
+    "yeşilırmak": {
+      "coins": 10000000,
+      "once": true,
+      "msg": "🎁 10.000.000 altın hediye kodu!"
+    }
+  },
   "liveEvent": {
     "active": false,
     "title": "Hafta Sonu 2x Etkinliği",
