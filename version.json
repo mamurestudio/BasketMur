@@ -1,11 +1,11 @@
 {
-  "version": "7.5.1",
-  "versionCode": 43,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.1.apk",
+  "version": "7.5.2",
+  "versionCode": 44,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.2.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🗺️ 20 Temalı Kuşak × 15 Bölüm (300 Bölüm): Her kuşağın özgün mekaniği, her 15. bölümde özel atmosferli Boss & sandık ödülü ve mikro-bulmacalar!\n• ⭐ 900 Yıldız Özel Sandıkları: 30'dan 900 yıldıza kadar mağazada satılmayan özel top, pota ve unvan ödülleri!\n• 🏀 Klasik Mod Evrimi: 25+ rekorlara Hızlı Başlangıç (×1.5), Altın Halka, Panya & Uzak Mesafe bonusları, 5 Swish +1 Can ve 20/40/65 kademeli zorluk fazları!\n---\nİlgilisine:\n• 🗺️ 20×15 Kuşak Mekanik Matrisi: Temel & Panya, Yatay/Dikey/Çapraz Pota, Rüzgarlı Sahil, Portal Laboratuvarı, Dar Çember & Süre, Bariyer & Trambolin, Ters Rüzgar & Swish, Çoklu Portal ve Ustalık Karma kuşakları (mevcut bölüm/yıldız ilerlemeleri korunur).\n• 🧩 Mikro-Bulmacalar & 20 Kuşak Boss: Tek Topla Portaldan Geçir, 15 Sn'de 4 Basket, Sadece Panyadan Sayı, Ard Arda 3 Temiz Swish ve Dar Çember bulmacaları + 15., 30., …, 300. bölümlerde ekstra sandıklı Boss sınavları.\n• ⭐ 900 Yıldız Özel Sandıkları: 30, 90, 180, 300, 500, 750 ve 900 yıldız barajlarında mağazada satılmayan özel Kuyruklu Yıldız / Kuantum Çekirdek / 900 Yıldız Efsanesi topları, Nebula / Güneş Tahtı potaları ve unvanlar.\n• 🏀 Klasik Mod Derinleştirme: Rekoru 25+ olanlara maç başında isteğe bağlı Hızlı Başlangıç (10. Sayı zorluğu + ×1.5 çarpan), sahada Altın Halka (+3), Panya & Uzak Mesafe ustalık bonusları, canı eksilmiş oyuncuya üst üste 5 temiz Swish'te +1 can geri kazanımı (maks başlangıç canı), sessiz canlı rekor/liderlik hedef çubuğu ve 20/40/65 sayılarında daralan çember, ters rüzgar ve hareketli panya fazları.",
+  "notes": "🏆 Kupa Ligi & Günün Tek Atışı\n⚽ 4 Dengeli Top Sınıfı & 30 Sn Dene\n⚡ Online 1v1 hızlandı, Hızlı Başlangıç düzeltildi\n---\nİlgilisine:\n• Kupalar Sokak'tan Efsane'ye lig sistemine bağlandı; günlük herkese aynı kurulum, günde 3 deneme, günlük liderlik tablosu.\n• Keskin/Panya/Hızlı/Alev dengeli top sınıfları; Bukalemun Top nötr. Pahalı ürünlerde 30 Sn Dene.\n• Haftalık meydan okuma sunucudan, iddialı viral skor kartı.\n• Rakip bekleme süresi ~4 sn, maç akışı hızlandı.",
   "announcement": {
     "id": "",
     "title": "",
