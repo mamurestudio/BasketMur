@@ -23,11 +23,11 @@
   },
   "promoCodes": {},
   "liveEvent": {
-    "active": false,
-    "title": "Hafta Sonu 2x Etkinliği",
-    "coinMult": 2,
+    "active": true,
+    "title": "Yılbaşı özel 3x Altın Yağmuru!",
+    "coinMult": 3,
     "xpMult": 2,
-    "endsAt": "2026-12-27"
+    "endsAt": "2026-12-31"
   },
   "maintenance": {
     "enabled": false,
