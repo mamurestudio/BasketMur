@@ -21,7 +21,13 @@
     "target": 45,
     "reward": 1500
   },
-  "promoCodes": {},
+  "promoCodes": {
+    "online": {
+      "coins": 15000,
+      "once": true,
+      "msg": "🎁 15.000 altın hediye kodu!"
+    }
+  },
   "liveEvent": {
     "active": true,
     "title": "Yılbaşı özel 3x Altın Yağmuru!",
