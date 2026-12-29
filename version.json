@@ -1,11 +1,11 @@
 {
-  "version": "7.6.0",
-  "versionCode": 49,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.6.0.apk",
+  "version": "7.6.1",
+  "versionCode": 50,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.6.1.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🤖 Yeni Vortex-9 Robot Kostümü, Siber Noktürn Müziği & Sıralı Giriş Müzikleri!\n🛡️ Gerçek Oyunculara Karşı Daha Adil & Beceri Odaklı Online 1v1 Blok Dengesi!\n👕 Kullanıcı Adı Değişmeden Ücretsiz Forma Numarası/Kısaltma Kaydı & Yeni Alt Şut Güç Çubuğu!\n---\nİlgilisine:\n• Yeni Vortex-9 Robot takımı mağazaya eklendi; Siber Kod temasına Siber Noktürn (#2) parçası ve her girişte sırayla dönen taze müzik akışı getirildi.\n• Online 1v1 PvP maçlarında blok penceresi yüksek yay (High Arc) ve seri blok dengesiyle yenilendi; bot maçlarındaki denge korundu.\n• Kullanıcı Adı, Unvan & Forma ekranında yalnızca Göğüs (3 Harf) veya Numara değiştirildiğinde 250 altın/isim kontrolü olmadan ücretsiz kaydedilir ve buluta senkronlanır.\n• Yeni alt şut güç barı, keskinleştirilmiş nişan çemberi, çakışmasız Pratik HUD, All-Star hizalaması, pro-arena LED tabelaları, tam Türkçe \"Temiz Atış\" bildirimleri, 9:16 dikey skor kartı ve yeni DEV rozeti eklendi.",
+  "notes": "📲 Yeni Tek Kullanımlık Cihazlar Arası Hesap Taşıma (TR-XXXX-XXXX, 10 dk)!\n♻️ Aynı Telefonda Veri Sıfırlama + Yedek Kurtarmada Sıfır Çift İsim!\n⚡ Yedek Geri Yükleme Sonrası Anında Otomatik Bulut Senkronu!\n---\nİlgilisine:\n• Kayıt Yedekle / Yükle ekranına 10 dakika geçerli tek kullanımlık TR-XXXX-XXXX hesap taşıma kodu eklendi: yeni telefona geçerken kullanıcı adın, BM-XXXX arkadaş kodun, arkadaşların ve liderlik sıran eksiksiz taşınır.\n• Android kalıcı donanım kimliği (deviceHash) açılışta her zaman öncelikli okunur; aynı cihazda veri sıfırlayıp BM6 yedeğini yüklediğinde eski hesabın otomatik birleşir ve liderlikte çift isim oluşmaz.\n• BM6 yedeği yüklendiği anda yerel liderlik önbelleği temizlenir ve bulut profili anında eşitlenir.",
   "announcement": {
     "id": "bm_poster_1798567899524",
     "title": "🏀 BasketMur",
