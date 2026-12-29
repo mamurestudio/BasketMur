@@ -1,11 +1,11 @@
 {
-  "version": "7.5.4",
-  "versionCode": 46,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.4.apk",
+  "version": "7.5.5",
+  "versionCode": 47,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.5.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🛡️ Tek Dokunuş İnteraktif Blok (BLOKLA!) & Canlı Rakip Atışı\n🎯 Temiz Kıvrımlı İmleç (%78 Net + %22 Yumuşak Solma) & 1–4 Adil Rüzgar\n✨ Nefes Alan Sıra Geçişi, Kompakt Sıra Hapı & Tutarlı Altın Şut Sonucu\n---\nİlgilisine:\n• 2D zemin gölge noktaları, yükseklik çizgileri ve alt iniş halkası kaldırıldı; temiz yeşil noktalı yaya dönüldü (Online 1v1'de yayın %78'i net, son %22'si pürüzsüz şeffaflaşır).\n• Online 1v1 savunma sırasındayken BLOKLA! butonu ve saha üstü tek dokunuş desteği eklendi (şut başı 1 zıplama hakkı, doğru zamanlamada BLOK! patlaması, erken/geç zıplamada ERKEN!/GEÇ! geri bildirimi).\n• Gerçek insan ve yapay rakip aynı canlı fizik atışı (1.22 sn) ve tek zıplama savunma akışını kullanır; atış çıktığında 10 sn şut saati durur, sonuç 0.60 sn net gösterildikten sonra sıra değişir.\n• Rüzgar şiddeti 1–4 aralığında dengelendi, hareketli pota hızı keyifli seviyeye çekildi; skorboard altında 1.1 sn görünen kompakt sıra hapı eklendi ve Altın Şut başlık/ödül/ses çelişkisi giderildi.",
+  "notes": "🎨 Yepyeni BasketMur İkonu: Sade, keskin ve modern alevli top + camgöbeği çember!\n🎯 Ferah Online 1v1 Şut Deneyimi: Savunmacı pota önünden çekildi, ilk 2 tur sabit pota!\n📱 Çakışmasız Maç İçi Arayüz: BLOKLA! butonu, ifade çubuğu ve üst bildirimler netleştirildi!\n---\nİlgilisine:\n• Android ana ekran (tüm mipmap & adaptive icon boyutları) ve oyun içi lobi/Hakkında ikonu sadeleştirilmiş modern tasarımla yenilendi.\n• Online 1v1 savunmacısı artık şut atılmadan önce potanın önünde beklemez; yan yardım pozisyonunda bekleyip bloğa sıçrar.\n• Online 1v1 ilk 2 turda pota sabit, sonraki turlarda dikey kaymasız ve dar yatay hareketli olacak şekilde dengelendi; bot blok sıklığı keyifli seviyeye çekildi.\n• Savunmada taktik slotlarının gizlenmesi (.skills-row.hidden), ifade çubuğunun yükseltilmesi ve toast konumunun skorboard altına alınmasıyla alt/üst tuş çakışmaları tamamen giderildi.",
   "announcement": {
     "id": "",
     "title": "",
