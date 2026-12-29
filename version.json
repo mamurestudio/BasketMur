@@ -1,11 +1,11 @@
 {
-  "version": "7.5.5",
-  "versionCode": 47,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.5.apk",
+  "version": "7.5.6",
+  "versionCode": 48,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.5.6.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🎨 Yepyeni BasketMur İkonu: Sade, keskin ve modern alevli top + camgöbeği çember!\n🎯 Ferah Online 1v1 Şut Deneyimi: Savunmacı pota önünden çekildi, ilk 2 tur sabit pota!\n📱 Çakışmasız Maç İçi Arayüz: BLOKLA! butonu, ifade çubuğu ve üst bildirimler netleştirildi!\n---\nİlgilisine:\n• Android ana ekran (tüm mipmap & adaptive icon boyutları) ve oyun içi lobi/Hakkında ikonu sadeleştirilmiş modern tasarımla yenilendi.\n• Online 1v1 savunmacısı artık şut atılmadan önce potanın önünde beklemez; yan yardım pozisyonunda bekleyip bloğa sıçrar.\n• Online 1v1 ilk 2 turda pota sabit, sonraki turlarda dikey kaymasız ve dar yatay hareketli olacak şekilde dengelendi; bot blok sıklığı keyifli seviyeye çekildi.\n• Savunmada taktik slotlarının gizlenmesi (.skills-row.hidden), ifade çubuğunun yükseltilmesi ve toast konumunun skorboard altına alınmasıyla alt/üst tuş çakışmaları tamamen giderildi.",
+  "notes": "🛡️ Online 1v1 Blok & Maç Başlangıcı Donma Hatası Giderildi!\n🔄 Maç Sonu Tekrar Oyna Tuşu Düzeltildi!\n⚡ Temiz Hızlı Eşleşme & Eski Soket Koruması!\n---\nİlgilisine:\n• Online 1v1 tur geçişinde ve maç açılışında şutör ortadan geldiğinde ekranın donmasına yol açan tanımsız değişken referansı (odRoundP -> odP) tamamen düzeltildi; her şut başında sonuç yazıları temizlenir.\n• Online 1v1 maç sonunda Tekrar Oyna tuşuna basınca maç sonu penceresinin (#gameOver) yeni eşleşme penceresinin üstünde kalması sorunu giderildi.\n• Eski/kapanan WebSocket soketlerinden gelen gecikmeli hata/bağlantı uyarıları yoksayılarak Hızlı Eşleşme açılışı pürüzsüz hale getirildi.",
   "announcement": {
     "id": "",
     "title": "",
