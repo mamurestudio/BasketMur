@@ -21,13 +21,7 @@
     "target": 45,
     "reward": 1500
   },
-  "promoCodes": {
-    "anamatrix": {
-      "coins": 11000,
-      "once": true,
-      "msg": "🎁 11.000 altın hediye kodu!"
-    }
-  },
+  "promoCodes": {},
   "liveEvent": {
     "active": true,
     "title": "Hafta Sonu 2x Etkinliği",
