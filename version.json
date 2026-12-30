@@ -1,11 +1,11 @@
 {
-  "version": "7.6.2",
-  "versionCode": 51,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.6.2.apk",
+  "version": "7.7.0",
+  "versionCode": 52,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.0.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "♻️ İlk Açılışta Tek Dokunuşla Eski Hesabı Geri Yükleme / Taşıma!\n🎨 Yenilenen, Taşmasız ve Ferah Yedek & Hesap Taşıma Arayüzü!\n---\nİlgilisine:\n• Yeni kurulumda \"Kullanıcı Adını Seç\" ekranının hemen altına \"Eski hesabın mı var? Yedekten Geri Yükle / Taşı\" kısayolu eklendi; geçici isim uydurmadan doğrudan BM6 yedeğini veya 10 dk TR-XXXX-XXXX taşıma kodunu yükleyebilirsin.\n• Kayıt Yedekle / Yükle ekranı 3 temiz karta ayrıldı, \"Taşı\" butonunun sağa taşması tamamen giderildi ve ilk kurulumdan açıldığında yalnızca geri yükleme/taşıma alanları öne çıkarıldı.",
+  "notes": "🌑 Yeni Obsidyen Gece Paleti & 📱 Cihazına Canlı Uyum Sağlayan Sistem Teması!\n👤 Üst Barda Birleşik Hesap & Yedekleme Merkezi + 📳 4 Seviyeli Yeni Haptik Motor!\n💻 Siber Kod Kalıcı Fiyatı 1.500 🪙 Oldu + 🎬 Yeni Sinematik Stüdyo İntrosu!\n---\nİlgilisine:\n• Gece modu soğuk lacivertten yüksek kontrastlı obsidyen-karbon / sıcak antrasit spor yayını paletine yenilendi; Gündüz ve Siber Kod temaları korundu.\n• Ayarlar → Tema sekmesine \"📱 Sistem\" eklendi; cihazın Gece/Gündüz ayarı değiştiğinde oyun anında uyum sağlar.\n• Üst çubuğa eklenen Hesap butonuyla profil, seviye/XP, Kupa Ligi, BM-XXXX arkadaş kodu, aktif takım/forma, kariyer özeti, tek tık Buluta Eşitle, BM6 yedek ve TR-XXXX-XXXX taşıma tek pencerede birleşti.\n• Nişan güç eşikleri, şut, panya, çember, temiz swish, seri/kombo, 1v1 BLOKLA!, son saniye, çark ve bomba için Android yerel dokunsal profiller ve 4 şiddet seviyesi (Kapalı/Hafif/Dengeli/Güçlü) eklendi.\n• Siber Kod kalıcı açılış fiyatı 4.500 🪙 → 1.500 🪙 olarak kalıcı düşürüldü; anamorfik ışık hüzmeli ve özel stüdyo ses imzalı hızlı açılış introsu eklendi.",
   "announcement": {
     "id": "bm_poster_1798567899524",
     "title": "🏀 BasketMur",
