@@ -1,7 +1,7 @@
 {
-  "version": "7.7.2",
-  "versionCode": 54,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.2.apk",
+  "version": "7.7.1",
+  "versionCode": 53,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.1.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
