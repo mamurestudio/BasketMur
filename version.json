@@ -1,11 +1,11 @@
 {
-  "version": "7.7.0",
-  "versionCode": 52,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.0.apk",
+  "version": "7.7.1",
+  "versionCode": 53,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.1.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🌑 Yeni Obsidyen Gece Paleti & 📱 Cihazına Canlı Uyum Sağlayan Sistem Teması!\n👤 Üst Barda Birleşik Hesap & Yedekleme Merkezi + 📳 4 Seviyeli Yeni Haptik Motor!\n💻 Siber Kod Kalıcı Fiyatı 1.500 🪙 Oldu + 🎬 Yeni Sinematik Stüdyo İntrosu!\n---\nİlgilisine:\n• Gece modu soğuk lacivertten yüksek kontrastlı obsidyen-karbon / sıcak antrasit spor yayını paletine yenilendi; Gündüz ve Siber Kod temaları korundu.\n• Ayarlar → Tema sekmesine \"📱 Sistem\" eklendi; cihazın Gece/Gündüz ayarı değiştiğinde oyun anında uyum sağlar.\n• Üst çubuğa eklenen Hesap butonuyla profil, seviye/XP, Kupa Ligi, BM-XXXX arkadaş kodu, aktif takım/forma, kariyer özeti, tek tık Buluta Eşitle, BM6 yedek ve TR-XXXX-XXXX taşıma tek pencerede birleşti.\n• Nişan güç eşikleri, şut, panya, çember, temiz swish, seri/kombo, 1v1 BLOKLA!, son saniye, çark ve bomba için Android yerel dokunsal profiller ve 4 şiddet seviyesi (Kapalı/Hafif/Dengeli/Güçlü) eklendi.\n• Siber Kod kalıcı açılış fiyatı 4.500 🪙 → 1.500 🪙 olarak kalıcı düşürüldü; anamorfik ışık hüzmeli ve özel stüdyo ses imzalı hızlı açılış introsu eklendi.",
+  "notes": "🏟️ Yenilenen Pro Spor Yayını Lobisi & Ferah Canlı Stadyum Vitrini!\n⚡ Asimetrik Espor Bento Mod Merkezi & 1 Dokunuşlu Taktik Çantası Çekmecesi!\n🌗 Gece / Gündüz / Siber Kod & Sistem Temasında Sıfır Kontrast Hatası!\n---\nİlgilisine:\n• Üst 2-satırlı Pro Spor Yayını barı yenilendi: taşmasız Altın/Kupa hapları, tam okunaklı Oyuncu Profil Çipi (LV + XP) ve tek tip yüzeyli, yüksek kontrastlı 6 araç ikonu (Hesap, Günlük Ödül, KOD, Güncelleme, Ayarlar, Hakkında).\n• Canlı stadyum sahası keskin köşeli yayın çerçevesiyle öne çıkarıldı; üst canlı şerit stadyum LED tabelasıyla çakışmaz, alt köşelerde kompakt Forma #XX ve Siber Kod hapları yer alır.\n• Orta-alt bölüm 2 sütunlu Pro Espor Bento Grid'e geçti: solda aktif mod Hero kartı (zorluk, rekor, 2 taktik önizlemesi, Tüm Modlar, 1 tık Klasik dönüşü ve keskin OYNA butonu), sağda Online 1v1 Canlı ve 300 Bölüm Challenge ilerleme kartları, altta tek satırda Taktik (2/2) + 4 yan mod.\n• 6 yeteneği adetleriyle gösteren açılır Taktik Çantası çekmecesi eklendi; ana ekran %35+ ferahlarken 2 slot seçimi tek dokunuşta kalır.\n• Gece, Gündüz, Siber Kod ve Sistem temalarının tamamında yüksek kontrast ve 360×640–430×932 arası tüm ekranlarda sıfır taşma doğrulandı.",
   "announcement": {
     "id": "bm_poster_1798567899524",
     "title": "🏀 BasketMur",
