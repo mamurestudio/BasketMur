@@ -7,11 +7,11 @@
   "forceUpdate": false,
   "notes": "🏟️ Yeni Stadyum, Akçaağaç Parke, Dinamik LED Pano & Pota Üstü Mimari Şut Saati!\n🏃 T-Pozuna Veda: Atletik Basketbolcu, Yeni Forma Fontu & Lobide Canlı Top Sektirme!\n✨ Estetik Pro Spor Yayını Basket Uyarıları & 2 Yeni Çevrimdışı Spor Fontu!\n---\nİlgilisine:\n• 2 Yeni Çevrimdışı Spor Fontu (Türkçe tam destek): Saha kenarı LED reklam panoları ve yayın şeritleri için Barlow Condensed (700/800), pota üstü MAMURE STUDIO ünitesi, forma numaraları ve skor başlıkları için Russo One eklendi.\n• Pota Üstü Mimari Şut Saati & Cam Panya: Pota direklerinin yazının içinden geçmesi tamamen giderildi; pahlı fırçalanmış titanyum gövde, tek net Mamure amblemi, reaktif LED durum şeridi, diyagonal cam yansımalı panya ve alt panya koruma pedi eklendi.\n• Çok Bölümlü Dijital LED Ribbon Board: Mikro-LED piksel matrisi, alüminyum çerçeve rayları, parkeye vuran renkli LED yansıması ve Alev / Savunma / Siber Kod anlarında hızlanan eğik yayın grafikleri.\n• Stilize Atletik Oyuncu & Canlı Lobi Sektirme: Doğal eklemli kollar, 3/4 atletik duruş, V-yaka forma, yüksek bilekli basketbol ayakkabısı, şut sonrası bilek takibi ve lobide ritmik top sektirme (Vortex-9 Robot & Siber Kaptan tam uyumlu).\n• Pro Spor Yayını Basket Uyarıları: Atış sonucu plakaları, yükselen +puan/+altın etiketleri, Türkçe spiker şeridi, ani saha olayı ve seviye/kat geçişleri yeni tipografi ve eğik yayın kasasıyla yenilendi.\n• 3 Tema Tam Uyumu & Lobi Cila: Gece, Gündüz ve Siber Kod temalarının tamamında saha/tribün/LED/pota tam senkron yenilenir; üst canlı etkinlik etiketi sağ kenardan kesilmez.",
   "announcement": {
-    "id": "bm_poster_1798567899524",
+    "id": "bm_admin_1798803886878",
     "title": "🏀 BasketMur",
-    "body": "Basketmur 1v1 Online modu yayında! \"online\" kodunu yaz, altınları kap!",
-    "action": "open_code",
-    "imageUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/notif/poster_1798567897500.jpg"
+    "body": "Oyuna geri dön! Pota seni bekliyor 🏀🔥",
+    "action": "",
+    "imageUrl": ""
   },
   "devChallenge": {
     "active": true,
