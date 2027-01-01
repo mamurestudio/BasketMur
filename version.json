@@ -29,7 +29,7 @@
     }
   },
   "liveEvent": {
-    "active": true,
+    "active": false,
     "title": "Yılbaşı özel 3x Altın Yağmuru!",
     "coinMult": 3,
     "xpMult": 2,
