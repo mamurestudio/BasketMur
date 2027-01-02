@@ -1,11 +1,11 @@
 {
-  "version": "7.7.1",
-  "versionCode": 53,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.1.apk",
+  "version": "7.7.3",
+  "versionCode": 55,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.3.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "🏟️ Yeni Stadyum, Akçaağaç Parke, Dinamik LED Pano & Pota Üstü Mimari Şut Saati!\n🏃 T-Pozuna Veda: Atletik Basketbolcu, Yeni Forma Fontu & Lobide Canlı Top Sektirme!\n✨ Estetik Pro Spor Yayını Basket Uyarıları & 2 Yeni Çevrimdışı Spor Fontu!\n---\nİlgilisine:\n• 2 Yeni Çevrimdışı Spor Fontu (Türkçe tam destek): Saha kenarı LED reklam panoları ve yayın şeritleri için Barlow Condensed (700/800), pota üstü MAMURE STUDIO ünitesi, forma numaraları ve skor başlıkları için Russo One eklendi.\n• Pota Üstü Mimari Şut Saati & Cam Panya: Pota direklerinin yazının içinden geçmesi tamamen giderildi; pahlı fırçalanmış titanyum gövde, tek net Mamure amblemi, reaktif LED durum şeridi, diyagonal cam yansımalı panya ve alt panya koruma pedi eklendi.\n• Çok Bölümlü Dijital LED Ribbon Board: Mikro-LED piksel matrisi, alüminyum çerçeve rayları, parkeye vuran renkli LED yansıması ve Alev / Savunma / Siber Kod anlarında hızlanan eğik yayın grafikleri.\n• Stilize Atletik Oyuncu & Canlı Lobi Sektirme: Doğal eklemli kollar, 3/4 atletik duruş, V-yaka forma, yüksek bilekli basketbol ayakkabısı, şut sonrası bilek takibi ve lobide ritmik top sektirme (Vortex-9 Robot & Siber Kaptan tam uyumlu).\n• Pro Spor Yayını Basket Uyarıları: Atış sonucu plakaları, yükselen +puan/+altın etiketleri, Türkçe spiker şeridi, ani saha olayı ve seviye/kat geçişleri yeni tipografi ve eğik yayın kasasıyla yenilendi.\n• 3 Tema Tam Uyumu & Lobi Cila: Gece, Gündüz ve Siber Kod temalarının tamamında saha/tribün/LED/pota tam senkron yenilenir; üst canlı etkinlik etiketi sağ kenardan kesilmez.",
+  "notes": "⚡ 120Hz Sıfır Kasma Optimizasyonu: Lobi ve şut anındaki tüm ağır çizimler önbelleklendi — yağ gibi akıcı!\n🏟️ Yeni Stadyum, Akçaağaç Parke, Dinamik LED Pano, Pota Üstü Şut Saati & Atletik Oyuncu!\n✨ Estetik Pro Spor Yayını Basket Uyarıları & 2 Yeni Çevrimdışı Spor Fontu!\n---\nİlgilisine:\n• 120Hz Sıfır Darboğaz Render Motoru: LED şerit, cam panya & MAMURE STUDIO şut saati, atletik oyuncu/savunmacı gövdeleri, 50 basketbol topu ve tüm yayın basket uyarıları DPR ölçekli offscreen sprite önbelleklerine taşındı.\n• Sıfır Per-Frame GPU Yükü: Ana döngüdeki tüm shadowBlur bulanıklık geçişleri, kare başı clip() maskeleri, strokeText/measureText çağrıları ve rüzgar/alev gradyan üretimleri tamamen kaldırıldı.\n• Görsel Kalite %100 Korundu: Barlow Condensed & Russo One çevrimdışı spor fontları, 3 tema uyumlu yeni stadyum/LED pano/pota tasarımı, lobide canlı top sektirme ve yeni yayın basket uyarıları tam netlikte ve yüksek kare hızında çalışır.",
   "announcement": {
     "id": "bm_admin_1798803886878",
     "title": "🏀 BasketMur",
