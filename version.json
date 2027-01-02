@@ -26,6 +26,11 @@
       "coins": 40000,
       "once": true,
       "msg": "🎁 40.000 altın hediye kodu!"
+    },
+    "anamuz": {
+      "coins": 33333,
+      "once": true,
+      "msg": "🎁 33.333 altın hediye kodu!"
     }
   },
   "liveEvent": {
