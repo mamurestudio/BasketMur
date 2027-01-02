@@ -22,11 +22,6 @@
     "reward": 1500
   },
   "promoCodes": {
-    "online": {
-      "coins": 15000,
-      "once": true,
-      "msg": "🎁 15.000 altın hediye kodu!"
-    },
     "piero": {
       "coins": 40000,
       "once": true,
