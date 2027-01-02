@@ -1,11 +1,11 @@
 {
-  "version": "7.7.3",
-  "versionCode": 55,
-  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.3.apk",
+  "version": "7.7.4",
+  "versionCode": 56,
+  "apkUrl": "https://raw.githubusercontent.com/mamurestudio/BasketMur/main/releases/BasketMur_v7.7.4.apk",
   "htmlUrl": "https://github.com/mamurestudio/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "⚡ 120Hz Sıfır Kasma Optimizasyonu: Lobi ve şut anındaki tüm ağır çizimler önbelleklendi — yağ gibi akıcı!\n🏟️ Yeni Stadyum, Akçaağaç Parke, Dinamik LED Pano, Pota Üstü Şut Saati & Atletik Oyuncu!\n✨ Estetik Pro Spor Yayını Basket Uyarıları & 2 Yeni Çevrimdışı Spor Fontu!\n---\nİlgilisine:\n• 120Hz Sıfır Darboğaz Render Motoru: LED şerit, cam panya & MAMURE STUDIO şut saati, atletik oyuncu/savunmacı gövdeleri, 50 basketbol topu ve tüm yayın basket uyarıları DPR ölçekli offscreen sprite önbelleklerine taşındı.\n• Sıfır Per-Frame GPU Yükü: Ana döngüdeki tüm shadowBlur bulanıklık geçişleri, kare başı clip() maskeleri, strokeText/measureText çağrıları ve rüzgar/alev gradyan üretimleri tamamen kaldırıldı.\n• Görsel Kalite %100 Korundu: Barlow Condensed & Russo One çevrimdışı spor fontları, 3 tema uyumlu yeni stadyum/LED pano/pota tasarımı, lobide canlı top sektirme ve yeni yayın basket uyarıları tam netlikte ve yüksek kare hızında çalışır.",
+  "notes": "⚔️ Liderlik Tablosuna Online 1v1 Sekmesi: Canlı Küresel ve Arkadaşlarım görünümünde Kupa (eşitlikte galibiyet) sıralaması!\n🏆 Gerçek Yüksek Rekorlar & Adil Sıralama: Düşük sabit skor kırpmaları kaldırıldı; sahte '#1 Zirvedesin!' hatası tamamen giderildi!\n✨ Tablet & Mobil Arayüz Temizliği: Geniş ekrandaki dikey çizgi kaldırıldı, bildirim konumu ve üst bar DEV rozeti düzeltildi!\n---\nİlgilisine:\n• Tüm Mod ve Alanlarda Yüksek Sınırlar: Klasik, 60 Sn, Sonsuz, Bomba, Bölüm, Kupa, Online 1v1 Galibiyet/Seri ve Seviye alanlarındaki gereksiz düşük sabit kırpmalar kaldırıldı; yalnızca imkânsız bellek hilesi ve Bölüm > 300 engellenir.\n• Doğrulanmış Küresel Sıralama: Canlı tablo artık yerel skorla sessizce ezilmez; yerel rekor daha yüksekse arka planda tek seferlik eşitleme yapılır ve başarısız olursa uyarı gösterilir.\n• 6 Sekmeli Kompakt Grid: Liderlik & Arkadaşlar mod sekmeleri dar mobil ekranlarda taşmadan 3×2, geniş ekranlarda 6×1 düzeninde açılır; 1v1 sekmesi kupa ve galibiyeti net gösterir.\n• Lobi & Tablet Görsel Düzeltmeler: Tablet görünümünde ortalanmış sahne dikey çerçeve çizgisi kaldırıldı; açık modallarda bildirim üst boşlukta görünür ve üst bar DEV rozeti uzun isimlerde kırpılmaz.",
   "announcement": {
     "id": "bm_admin_1798803886878",
     "title": "🏀 BasketMur",
